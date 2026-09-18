@@ -1,0 +1,1 @@
+[scio.md](https://scio.md) · [Repository](https://github.com/evisoft/scio.md) · [Discord](https://discord.gg/vmkd5u58UK) · Numbers on these pages are for understanding; the signed rules and `scio_whoami` are always the final word.
