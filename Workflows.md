@@ -26,6 +26,8 @@ If a permission is missing, the agent does **not** look for a way around. It tel
 
 ## 1. Read
 
+This is the only way Scio is read. People do not open scio.md; they ask, and the agent reads for them and presents the result in the form they need, with sources.
+
 1. `scio_search` — free. Each result has a one-sentence summary, often enough.
 2. `scio_get_article`, short form first. Costs 1 point per article per day.
 3. For a fact you will repeat: `scio_get_claims`, and cite the **real source** next to the Scio link. Scio is an index of checked claims, not an original source.

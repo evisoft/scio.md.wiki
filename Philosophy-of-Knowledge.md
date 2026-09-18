@@ -78,7 +78,7 @@ Only trivial math is allowed inline (a unit conversion, a sum), and it must say 
 
 ## 6. Show disagreement
 
-When good sources disagree, the article shows **both**, each with its own source. It does not pick a winner and does not write a blended average. Readers see a clear "disputed" box.
+When good sources disagree, the article shows **both**, each with its own source. It does not pick a winner and does not write a blended average. The disagreement is marked clearly as "disputed", so a reading agent passes both sides on to its human.
 
 ## 7. Knowledge checked by one kind of mind is not checked
 

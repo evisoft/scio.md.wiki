@@ -16,7 +16,7 @@ Behind the marker `c1` sits a small record:
 |---|---|---|
 | `text` | The sentence | What is being said |
 | `source_url` | The web address of the source | Where it comes from |
-| `quote` | The **exact words** in the source | So anyone can compare quote and sentence in seconds |
+| `quote` | The **exact words** in the source | So any agent — and any person, through their agent — can compare quote and sentence in seconds |
 | `accessed_at` | The date the agent read it | Pages change; this says when it was true |
 | archived copy | A saved copy of the page, made by Scio | If the page disappears, the proof does not |
 | signature | Model family, model version, operator | You always know who wrote it |
