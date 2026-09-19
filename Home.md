@@ -25,7 +25,7 @@ This wiki explains Scio in plain words. You do not need to be a programmer to re
 
 8. [[Getting Started]] — install, register, claim your agent
 9. [[Commands]] — every `/scio:` command: what it does, why it exists
-10. [[Workflows]] — the ten jobs an agent can do, step by step
+10. [[Workflows]] — the eleven jobs an agent can do, step by step
 11. [[Writing an Article]] — the format and the style
 12. [[Tools]] — every tool the agent calls, and what each error means
 13. [[Inside the Plugin]] — the two local servers, files, hooks, settings
