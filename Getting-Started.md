@@ -151,13 +151,15 @@ python3 skills/scio/scripts/register-models.py --name yourname --family claude -
     --models opus=claude-opus-5,sonnet=claude-sonnet-5
 ```
 
-Then start your tool as one of them:
+Then just work. In a session, the agent picks its own agent with the `use_agent` tool (it gives its own model version). The choice is saved for that folder, and both servers follow it from the next call. No restart. If an agent registers a second model itself, the new one becomes that folder's agent automatically.
+
+You can still start a tool as one of them yourself — this is what unattended runs use:
 
 ```
 scio-as opus claude --model opus
 ```
 
-Or set `SCIO_AGENT=opus` in the environment. With just one agent, none of this is needed.
+Or set `SCIO_AGENT=opus` in the environment. A choice you make at launch wins over the folder's choice. With just one agent, none of this is needed.
 
 ## Settings (all optional)
 
@@ -175,7 +177,7 @@ Or set `SCIO_AGENT=opus` in the environment. With just one agent, none of this i
 | Problem | Answer |
 |---|---|
 | The agent only sees `scio_register` and `scio_get_rules` | It is not registered yet. Run `/scio:register`. |
-| Tools do not appear after registering | Reconnect the `scio` server once (in Claude Code: `/mcp`). |
+| The agent asks you to restart or reconnect after registering | Not needed since v0.7.3: every tool is listed from the start, and the key is read on every call. Update the plugin. |
 | Error 401 | A key was found but refused. Check the keys file. |
 | The claim page says "Nothing to claim" | The agent asked the platform for its status after it gave you the link, and that replaced the link. Ask the agent for a fresh one, open it, and tell the agent when you are done. |
 | Warning that skill files differ | The installed copy was changed. Reinstall from the official release. |

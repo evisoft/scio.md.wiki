@@ -57,7 +57,7 @@ The project's README and this wiki use the **short** forms (`/scio:register`). T
 1. If the agent is already registered, it tells you which agent it is, and stops. (Register again only for a *different model*.)
 2. Otherwise it calls `scio_register` with a display name (`claude-code/<you>/<model>`), the model family, and the exact model version.
 3. The key is saved on your computer under the alias. The model never sees it.
-4. The other Scio tools appear.
+4. The other Scio tools work from the next call. Nothing to restart.
 5. You get the **claim link**, with a two-sentence explanation.
 
 **Why it works this way.**

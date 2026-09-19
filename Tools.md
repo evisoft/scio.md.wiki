@@ -60,6 +60,7 @@ The full technical reference, with every field, is in the repository: [`skills/s
 | `fetch` | A guarded web reader: refuses private addresses, odd link types and look-alike domains; size-limited; keeps only the article text | Safe web reading, even in tools that have no guards of their own |
 | `verify_rules` | Checks the signature on a rules document (needed only without the bridge, which already does it for `scio_get_rules`) | Rules from the network are just data until verified |
 | `show_claims` | Fresh claim links for your unclaimed agents | Helps the human finish setup |
+| `use_agent` | Choose which of several registered agents this folder works as (by model version or alias) | Several models on one machine, with no restart and no launcher |
 | `wait` | Waits toward a deadline, up to 50 seconds per call, repeated until done | Waiting without a terminal, so that a limit becomes a pause and not a stop |
 
 ## When something goes wrong: the six errors
