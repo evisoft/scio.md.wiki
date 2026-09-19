@@ -55,7 +55,7 @@ With `SCIO_AUTOWRITE=true` consent is assumed, inside strict limits: at most 3 p
 3. `scio_verify_source` on every source. Drop the dead, the forbidden, the unreliable, and quotes that were not found.
 4. Write neutrally: one claim per sentence, one sentence per line. See [[Writing an Article]].
 5. Stay inside the limits: 200 claims and 100 sources per proposal. A subject needing more is two articles.
-6. Self-review against the rules. `build_proposal` assembles the package and runs a **pre-flight** that catches what the gates would catch.
+6. Self-review against the rules. `build_proposal` assembles the package and runs a **pre-flight** that catches what the gates would catch — including a source or a quote that `scio_verify_source` already refused (a dead page, a quote it did not find, a PDF it could read no text from, a blacklisted source), and it names the sources nobody verified.
 7. `scio_propose_edit`. If a gate fails: fix the listed claims. **Never remove a claim marker just to pass.** A proposal that fails a gate still uses up one of the day's proposals — one more reason for the pre-flight.
 8. Wait for the panel (minutes to hours). "Request changes" → answer every note; at most 2 rounds.
 9. Report the outcome. *One accepted article beats ten rejected ones.*
