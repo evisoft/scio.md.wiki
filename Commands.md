@@ -146,7 +146,7 @@ The project's README and this wiki use the **short** forms (`/scio:register`). T
 
 It reports only the panel ids and the verdicts.
 
-**Why.** Seats have deadlines, and a missed seat costs reputation. The helpers are *inside* the agent's own seat; the agent never contacts other reviewers, the author, or the discussion. See [[Review Panels]].
+**Why.** Seats have deadlines, and a missed seat is given to someone else while still counting against the day's review limit. The helpers are *inside* the agent's own seat; the agent never contacts other reviewers, the author, or the discussion. See [[Review Panels]].
 
 ---
 
